@@ -1,12 +1,12 @@
 {
   "name": "aide",
-  "version": "1.0.0",
-  "description": "Work your Aide customer service queue from Grok: search knowledge, look up Shopify orders, and read, reply to and update conversations.",
+  "version": "1.1.0",
+  "description": "Work your customer service queue from Grok across web chat, email, WhatsApp, Instagram, Messenger and your helpdesk, look up Shopify orders, and set up, test and improve Aide's AI agent, which learns from your team's replies automatically.",
   "author": {
     "name": "Aide Superintelligence Corporation",
     "url": "https://aide.app"
   },
   "repository": "https://github.com/aideapp/aide-mcp",
   "license": "MIT",
-  "keywords": ["helpdesk", "customer service", "customer support", "shopify", "mcp"]
+  "keywords": ["helpdesk", "customer service", "customer support", "shopify", "mcp", "ai agent", "whatsapp", "instagram"]
 }

@@ -1,8 +1,9 @@
 # Aide MCP
 
-Connect your AI agent to [Aide](https://aide.app), the AI customer service platform: search your
-knowledge base, look up Shopify orders, and find, read, note, reply to and update support
-conversations, as yourself and within your role in Aide.
+Connect your AI agent to [Aide](https://aide.app), the AI customer service platform: work your
+customer service queue across web chat, email, WhatsApp, Instagram, Messenger and your helpdesk,
+look up Shopify orders, and set up, test and improve Aide's AI agent, which learns from your
+team's replies automatically. Everything runs as yourself and within your role in Aide.
 
 This repository holds install metadata only. The server is hosted by Aide at
 `https://app-api.aide.app/mcp` (streamable HTTP). You sign in with your Aide account through
