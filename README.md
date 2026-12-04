@@ -60,6 +60,34 @@ Then run `codex mcp login aide`.
 
 Sign in with your Aide account when the app asks. There is no server address to type.
 
+## What the tools can do
+
+The tools act as you, within your role in Aide: an agent can't do what only owners and admins
+can. Most of them read: conversations, customers' orders, knowledge, settings and analytics. The
+others change things, and some of those can't be undone:
+
+- **Send:** reply to customers on their channel (email, chat, WhatsApp, Instagram, Messenger or
+  the helpdesk ticket), send emails from your support mailboxes, and book or cancel meetings on
+  your calendar with the customer invited. A message that has gone out can't be unsent.
+- **Publish:** deploy or pause the AI agent and choose the inboxes it answers, set procedures
+  live, add or change the knowledge articles and instructions it uses, and change the chat widget
+  your customers see.
+- **Delete:** knowledge articles, sources and collections, procedures, agent instructions, macros,
+  topics, teams, routing and SLA rules, email drafts, connections to other apps, and settings
+  such as saved views and business hours. Conversations can't be deleted.
+- **Pay:** refund or cancel orders on your Shopify store (above your approval limits, they wait
+  for an admin), change an order's address or items, send a replacement or start a return. Start
+  or change your Aide plan (a new plan opens Stripe Checkout in your browser; an
+  upgrade charges the prorated difference), end a trial early (the card is charged that day) or
+  cancel the subscription.
+- **Change access:** invite teammates, change their roles and teams, remove them or revoke an
+  invitation, and, for the owner, transfer ownership of the workspace. Connect or disconnect apps
+  such as Shopify or a helpdesk, and rotate the chat widget's secret.
+
+Every tool carries MCP's read-only, destructive and open-world hints, so your AI app can ask you
+before it runs one that changes something. Owners and admins can list what connected AI apps
+changed.
+
 ## Access and data
 
 Connected apps see only what you can see in Aide, and every action is recorded as you. Refunds
