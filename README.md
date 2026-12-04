@@ -10,8 +10,6 @@ OAuth; there is no API key to configure. Requires an Aide account.
 
 ## Cursor
 
-Install **Aide** from the Cursor Marketplace, or:
-
 [![Add Aide to Cursor](https://cursor.com/deeplink/mcp-install-dark.png)](https://cursor.com/link/mcp/install?name=aide&config=eyJ1cmwiOiJodHRwczovL2FwcC1hcGkuYWlkZS5hcHAvbWNwIn0=)
 
 Or add to `~/.cursor/mcp.json`:
